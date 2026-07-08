@@ -1,0 +1,16 @@
+Embedding,Tokenizer,F1-score
+Word2Vec,Whitespace,0.4661
+Word2Vec,NLTK,0.6723
+Word2Vec,WordPiece,0.7212
+GloVe,Whitespace,0.7425
+GloVe,NLTK,0.7423
+GloVe,WordPiece,0.7396
+FastText,Whitespace,0.7082
+FastText,NLTK,0.7123
+FastText,WordPiece,0.7183
+ELMo,Whitespace,0.0782
+ELMo,NLTK,0.1113
+ELMo,WordPiece,0.3481
+BERT,Whitespace,0.8140
+BERT,NLTK,0.8217
+BERT,WordPiece,0.6978
